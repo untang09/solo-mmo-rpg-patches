@@ -1,8 +1,8 @@
 {
-  "version": "0.8.3",
-  "code": 64,
+  "version": "0.9.0",
+  "code": 65,
   "base_code": 41,
-  "notes": "Ravagers can now equip the map 2 greatswords. World bosses respawn after 5 s, elites after 1 min, monsters twice as fast. Fixed walking that could stop short near trees.",
+  "notes": "Ashen Barrows opens after you defeat Thornmother: 7 zones (Lv61-87) of much tougher monsters and the Lv90 Bone Warlord. Third job Doomblade at Lv60. Warrior skills go deeper and every class has an endless skill.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.8.3/patch_64_android.pck",
-      "sha256": "5b3cd71c63cff154e6f872a8daa5a77b20df7882b8870a690acdeeaee692c697",
-      "size": 831488
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.9.0/patch_65_android.pck",
+      "sha256": "eff82a2f74e986d61dd09900600abccbcf737d19af46729a497d6fe755f860bf",
+      "size": 1005368
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.8.3/patch_64_windows.pck",
-      "sha256": "5b3cd71c63cff154e6f872a8daa5a77b20df7882b8870a690acdeeaee692c697",
-      "size": 831488
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.9.0/patch_65_windows.pck",
+      "sha256": "eff82a2f74e986d61dd09900600abccbcf737d19af46729a497d6fe755f860bf",
+      "size": 1005368
     }
   }
 }
