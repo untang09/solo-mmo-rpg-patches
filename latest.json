@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
-  "code": 65,
+  "version": "0.9.1",
+  "code": 66,
   "base_code": 41,
-  "notes": "Ashen Barrows opens after you defeat Thornmother: 7 zones (Lv61-87) of much tougher monsters and the Lv90 Bone Warlord. Third job Doomblade at Lv60. Warrior skills go deeper and every class has an endless skill.",
+  "notes": "Fixed: a Doomblade can raise Warrior skills again. Job changes no longer reset your stats (use the Class Trainer resets if you want to).",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.9.0/patch_65_android.pck",
-      "sha256": "eff82a2f74e986d61dd09900600abccbcf737d19af46729a497d6fe755f860bf",
-      "size": 1005368
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.9.1/patch_66_android.pck",
+      "sha256": "30eea2bfba9aff9320c7e7c087e53844bbd239fa8aebe152e5795f493582246b",
+      "size": 1005432
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.9.0/patch_65_windows.pck",
-      "sha256": "eff82a2f74e986d61dd09900600abccbcf737d19af46729a497d6fe755f860bf",
-      "size": 1005368
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.9.1/patch_66_windows.pck",
+      "sha256": "30eea2bfba9aff9320c7e7c087e53844bbd239fa8aebe152e5795f493582246b",
+      "size": 1005432
     }
   }
 }
