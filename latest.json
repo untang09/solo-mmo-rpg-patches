@@ -1,8 +1,8 @@
 {
-  "version": "0.8.2",
-  "code": 63,
+  "version": "0.8.3",
+  "code": 64,
   "base_code": 41,
-  "notes": "Blackroot Forest opens after you defeat Briarheart: 7 new zones (Lv31-57), the Lv60 boss Thornmother, greatsword-only loot. New Hands slot (gauntlets). Waystone fast travel in town and Return Scrolls. Second job: Ravager at Lv30.",
+  "notes": "Ravagers can now equip the map 2 greatswords. World bosses respawn after 5 s, elites after 1 min, monsters twice as fast. Fixed walking that could stop short near trees.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.8.2/patch_63_android.pck",
-      "sha256": "f514eb489377fac45fd4ed7b2a2ec12c704bf10752c531d3a54a3ba2a722a8f0",
-      "size": 830272
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.8.3/patch_64_android.pck",
+      "sha256": "5b3cd71c63cff154e6f872a8daa5a77b20df7882b8870a690acdeeaee692c697",
+      "size": 831488
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.8.2/patch_63_windows.pck",
-      "sha256": "f514eb489377fac45fd4ed7b2a2ec12c704bf10752c531d3a54a3ba2a722a8f0",
-      "size": 830272
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.8.3/patch_64_windows.pck",
+      "sha256": "5b3cd71c63cff154e6f872a8daa5a77b20df7882b8870a690acdeeaee692c697",
+      "size": 831488
     }
   }
 }
