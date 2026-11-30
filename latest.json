@@ -1,8 +1,8 @@
 {
-  "version": "0.10.5",
-  "code": 72,
+  "version": "0.11.0",
+  "code": 73,
   "base_code": 41,
-  "notes": "The combo finisher's splash is back to 60% (other combo strikes stay at 25%).",
+  "notes": "Star Forging: slot stars, separate from +, very hard (gold + Star Shards from elites and bosses; protect for double cost). Starred gear shimmers with a new light every 5 stars, plus a full-set aura.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.5/patch_72_android.pck",
-      "sha256": "3d085538bd3b2a1de9bb5a96ba04b5b7afe7d02fde180fb2fe8aa721f3f86d21",
-      "size": 1030024
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.11.0/patch_73_android.pck",
+      "sha256": "935eaf0a4b3501a193d8cc5f0af3e2b213b13261ce3bc00bfbad6146aea072f3",
+      "size": 1053092
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.5/patch_72_windows.pck",
-      "sha256": "3d085538bd3b2a1de9bb5a96ba04b5b7afe7d02fde180fb2fe8aa721f3f86d21",
-      "size": 1030024
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.11.0/patch_73_windows.pck",
+      "sha256": "935eaf0a4b3501a193d8cc5f0af3e2b213b13261ce3bc00bfbad6146aea072f3",
+      "size": 1053092
     }
   }
 }
