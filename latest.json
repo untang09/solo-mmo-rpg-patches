@@ -1,8 +1,8 @@
 {
-  "version": "0.14.4",
-  "code": 80,
+  "version": "0.14.5",
+  "code": 81,
   "base_code": 41,
-  "notes": "Much faster map changes (no more long freeze entering or leaving Boss Chapters), a loading screen, and no hitch when a boss falls.",
+  "notes": "New Damage Trial in Ashvale (60 s on the Training Golem, endless ranks, daily rewards). Night torch light, shattering finishers, smoother star shimmer. Aftershock retired; earlier classes' skill points count toward unlocking.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.4/patch_80_android.pck",
-      "sha256": "c01de6b62969cbb37b9612fddb43a098608cf667cdc6e84888851729ccdadab2",
-      "size": 1115160
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.5/patch_81_android.pck",
+      "sha256": "861cfb4474c9638d8e1af7718e9fadeb052f5def2eb0a3059530dc2654b4dfba",
+      "size": 1144648
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.4/patch_80_windows.pck",
-      "sha256": "c01de6b62969cbb37b9612fddb43a098608cf667cdc6e84888851729ccdadab2",
-      "size": 1115160
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.5/patch_81_windows.pck",
+      "sha256": "861cfb4474c9638d8e1af7718e9fadeb052f5def2eb0a3059530dc2654b4dfba",
+      "size": 1144648
     }
   }
 }
