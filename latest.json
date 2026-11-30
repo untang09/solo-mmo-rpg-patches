@@ -1,8 +1,8 @@
 {
-  "version": "0.10.1",
-  "code": 68,
+  "version": "0.10.2",
+  "code": 69,
   "base_code": 41,
-  "notes": "New look: semi-chibi characters, huge greatswords in five different shapes, hair stays under hats and clothes no longer sink into the body.",
+  "notes": "Blade trails: white for normal attacks, purple for combos. Bigger slash effects that cover the whole greatsword. New Cartwheel Slash move and a flashier combo chain.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.1/patch_68_android.pck",
-      "sha256": "ad818cf281b77294872714c90b97cef03a44b6d7bddf9e16eb5b4982867fc587",
-      "size": 1007960
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.2/patch_69_android.pck",
+      "sha256": "9ad0355e67dc833ae86a0ec84aaf204dc056c317c643c1fea90fa501d62d1b40",
+      "size": 1016392
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.1/patch_68_windows.pck",
-      "sha256": "ad818cf281b77294872714c90b97cef03a44b6d7bddf9e16eb5b4982867fc587",
-      "size": 1007960
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.2/patch_69_windows.pck",
+      "sha256": "9ad0355e67dc833ae86a0ec84aaf204dc056c317c643c1fea90fa501d62d1b40",
+      "size": 1016392
     }
   }
 }
