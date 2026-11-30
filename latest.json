@@ -1,8 +1,8 @@
 {
-  "version": "0.10.0",
-  "code": 67,
+  "version": "0.10.1",
+  "code": 68,
   "base_code": 41,
-  "notes": "Updates now install by themselves when you start the game. No more white flash on hits. AGI now gives Multi-hit % (no cap, costs double; your AGI points are refunded). Maxed Perfect Rhythm makes auto-hunt combos always PERFECT.",
+  "notes": "New look: semi-chibi characters, huge greatswords in five different shapes, hair stays under hats and clothes no longer sink into the body.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.0/patch_67_android.pck",
-      "sha256": "f0bff6e1478b3a01ab3453c68070529e1126843810f67f3d00aae313b4764155",
-      "size": 1009080
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.1/patch_68_android.pck",
+      "sha256": "ad818cf281b77294872714c90b97cef03a44b6d7bddf9e16eb5b4982867fc587",
+      "size": 1007960
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.0/patch_67_windows.pck",
-      "sha256": "f0bff6e1478b3a01ab3453c68070529e1126843810f67f3d00aae313b4764155",
-      "size": 1009080
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.1/patch_68_windows.pck",
+      "sha256": "ad818cf281b77294872714c90b97cef03a44b6d7bddf9e16eb5b4982867fc587",
+      "size": 1007960
     }
   }
 }
