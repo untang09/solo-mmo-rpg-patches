@@ -1,8 +1,8 @@
 {
-  "version": "0.11.0",
-  "code": 73,
+  "version": "0.12.0",
+  "code": 74,
   "base_code": 41,
-  "notes": "Star Forging: slot stars, separate from +, very hard (gold + Star Shards from elites and bosses; protect for double cost). Starred gear shimmers with a new light every 5 stars, plus a full-set aura.",
+  "notes": "Boss Raids: a Raid Gate in Ashvale leads to Briarheart, Thornmother and the Bone Warlord - now raid-only bosses with phases, warning circles, adds and a 5-minute berserk timer. 3 reward claims a day.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.11.0/patch_73_android.pck",
-      "sha256": "935eaf0a4b3501a193d8cc5f0af3e2b213b13261ce3bc00bfbad6146aea072f3",
-      "size": 1053092
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.12.0/patch_74_android.pck",
+      "sha256": "85d96d0d390442bfdabeee0e9433e5488854f000484b8b5844c15bee56474801",
+      "size": 1072808
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.11.0/patch_73_windows.pck",
-      "sha256": "935eaf0a4b3501a193d8cc5f0af3e2b213b13261ce3bc00bfbad6146aea072f3",
-      "size": 1053092
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.12.0/patch_74_windows.pck",
+      "sha256": "85d96d0d390442bfdabeee0e9433e5488854f000484b8b5844c15bee56474801",
+      "size": 1072808
     }
   }
 }
