@@ -1,8 +1,8 @@
 {
-  "version": "0.14.6",
-  "code": 82,
+  "version": "0.14.7",
+  "code": 83,
   "base_code": 41,
-  "notes": "5 boss keys a day. Doomblade and the way to Ashen Barrows no longer need a boss kill.",
+  "notes": "Combo strikes now roll Multi-hit (AGI / Multi-hit gear) like normal attacks.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.6/patch_82_android.pck",
-      "sha256": "17b34cbd328af7a9800e4c8d2854f8502e4d646e9f04b0d0c33c9d7f0cf6168c",
-      "size": 1144728
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.7/patch_83_android.pck",
+      "sha256": "cd46d37cde7a93b3a0406fbf8f774fc7fcaba716e34bfde2b85fd4ccb16acb8e",
+      "size": 1145672
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.6/patch_82_windows.pck",
-      "sha256": "17b34cbd328af7a9800e4c8d2854f8502e4d646e9f04b0d0c33c9d7f0cf6168c",
-      "size": 1144728
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.7/patch_83_windows.pck",
+      "sha256": "cd46d37cde7a93b3a0406fbf8f774fc7fcaba716e34bfde2b85fd4ccb16acb8e",
+      "size": 1145672
     }
   }
 }
