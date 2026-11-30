@@ -1,8 +1,8 @@
 {
-  "version": "0.12.0",
-  "code": 74,
+  "version": "0.13.0",
+  "code": 75,
   "base_code": 41,
-  "notes": "Boss Raids: a Raid Gate in Ashvale leads to Briarheart, Thornmother and the Bone Warlord - now raid-only bosses with phases, warning circles, adds and a 5-minute berserk timer. 3 reward claims a day.",
+  "notes": "Boss Chapters: an endless ladder of boss fights through the Raid Gate. 2 boss keys a day, used only when you win. Sweep cleared chapters for their reward.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.12.0/patch_74_android.pck",
-      "sha256": "85d96d0d390442bfdabeee0e9433e5488854f000484b8b5844c15bee56474801",
-      "size": 1072808
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.13.0/patch_75_android.pck",
+      "sha256": "606a1fed21a4f4880ee079e742cfb565b4f2d9e69efd2e41ebc56ec2be423fad",
+      "size": 1080680
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.12.0/patch_74_windows.pck",
-      "sha256": "85d96d0d390442bfdabeee0e9433e5488854f000484b8b5844c15bee56474801",
-      "size": 1072808
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.13.0/patch_75_windows.pck",
+      "sha256": "606a1fed21a4f4880ee079e742cfb565b4f2d9e69efd2e41ebc56ec2be423fad",
+      "size": 1080680
     }
   }
 }
