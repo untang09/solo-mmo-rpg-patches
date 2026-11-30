@@ -1,8 +1,8 @@
 {
-  "version": "0.14.0",
-  "code": 76,
+  "version": "0.14.1",
+  "code": 77,
   "base_code": 41,
-  "notes": "Day and night follow your clock: moonlit nights with stars, warm dawns and dusks. At night EXP and drops +10%, monsters fiercer. Menu option: Always day.",
+  "notes": "Much smoother and cooler on phones (merged scenery and monster meshes, lighter minimap and shadows). Slower, weightier combos. Big spinning slashes on flips. DEX no longer adds attack speed.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.0/patch_76_android.pck",
-      "sha256": "0584497b79ed2b958debf1d9ce229f522221ad8ac2222ef1e640f1209ed10974",
-      "size": 1089680
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.1/patch_77_android.pck",
+      "sha256": "b3c950fa2c05b02254529a833e6dc0952843f3667438535e7e8aa737a5509018",
+      "size": 1106120
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.0/patch_76_windows.pck",
-      "sha256": "0584497b79ed2b958debf1d9ce229f522221ad8ac2222ef1e640f1209ed10974",
-      "size": 1089680
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.1/patch_77_windows.pck",
+      "sha256": "b3c950fa2c05b02254529a833e6dc0952843f3667438535e7e8aa737a5509018",
+      "size": 1106120
     }
   }
 }
