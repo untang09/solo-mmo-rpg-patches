@@ -1,8 +1,8 @@
 {
-  "version": "0.10.2",
-  "code": 69,
+  "version": "0.10.3",
+  "code": 70,
   "base_code": 41,
-  "notes": "Blade trails: white for normal attacks, purple for combos. Bigger slash effects that cover the whole greatsword. New Cartwheel Slash move and a flashier combo chain.",
+  "notes": "Random options on dropped gear (ATK Speed rarest, up to +25). Doomblade Soul Charge: kills and PERFECT presses store souls, the finisher releases them as explosions. Doomblade skills reworked around souls.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.2/patch_69_android.pck",
-      "sha256": "9ad0355e67dc833ae86a0ec84aaf204dc056c317c643c1fea90fa501d62d1b40",
-      "size": 1016392
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.3/patch_70_android.pck",
+      "sha256": "2f364329de9594191ce2356bd7e80b618522b94f0c96433b30ffee7e367ad249",
+      "size": 1029128
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.2/patch_69_windows.pck",
-      "sha256": "9ad0355e67dc833ae86a0ec84aaf204dc056c317c643c1fea90fa501d62d1b40",
-      "size": 1016392
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.3/patch_70_windows.pck",
+      "sha256": "2f364329de9594191ce2356bd7e80b618522b94f0c96433b30ffee7e367ad249",
+      "size": 1029128
     }
   }
 }
