@@ -1,8 +1,8 @@
 {
-  "version": "0.14.2",
-  "code": 78,
+  "version": "0.14.3",
+  "code": 79,
   "base_code": 41,
-  "notes": "Flips and leaps: arms reach out to full length so the blade trail paints wide, flowing curves. The spinning disc effect is gone.",
+  "notes": "Blade trails fade faster. Hard combo moves leave a glowing purple-to-gold trail with sparks. Maxed Perfect Rhythm: every press in the window is PERFECT, no waiting.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.2/patch_78_android.pck",
-      "sha256": "95ae4a5490727fd4b5472017acff8153bfa3979728bce549ae27a663e53fa345",
-      "size": 1104552
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.3/patch_79_android.pck",
+      "sha256": "22cd52fb2f61c070bcab842279dd5bc6f74989edfc6f2d57ffe2ec82dce8079c",
+      "size": 1106616
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.2/patch_78_windows.pck",
-      "sha256": "95ae4a5490727fd4b5472017acff8153bfa3979728bce549ae27a663e53fa345",
-      "size": 1104552
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.3/patch_79_windows.pck",
+      "sha256": "22cd52fb2f61c070bcab842279dd5bc6f74989edfc6f2d57ffe2ec82dce8079c",
+      "size": 1106616
     }
   }
 }
