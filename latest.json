@@ -1,8 +1,8 @@
 {
-  "version": "0.14.8",
-  "code": 84,
+  "version": "0.15.0",
+  "code": 85,
   "base_code": 41,
-  "notes": "Windows never go past the screen: the bag and the merchant's sell list scroll, the X and Sell buttons are always reachable.",
+  "notes": "New map 4: Frostspire Highlands (Lv 91-150) - much tougher, snow, frozen lakes, aurora. New Cloak slot, Mythic drops with special effects, Boss Chapter 30 Frost Colossus. Faster loading.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.8/patch_84_android.pck",
-      "sha256": "8903f81d25d4e6a4282bed87a2f4a45486ef57e0648762ee9cbf42e7a079bb26",
-      "size": 1148680
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.15.0/patch_85_android.pck",
+      "sha256": "de9a2e1a1f0d90b82c2a1032ffebcee0dfe3aaa8af1defb454346008809b6f49",
+      "size": 1329740
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.8/patch_84_windows.pck",
-      "sha256": "8903f81d25d4e6a4282bed87a2f4a45486ef57e0648762ee9cbf42e7a079bb26",
-      "size": 1148680
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.15.0/patch_85_windows.pck",
+      "sha256": "de9a2e1a1f0d90b82c2a1032ffebcee0dfe3aaa8af1defb454346008809b6f49",
+      "size": 1329740
     }
   }
 }
