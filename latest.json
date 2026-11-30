@@ -1,8 +1,8 @@
 {
-  "version": "0.10.3",
-  "code": 70,
+  "version": "0.10.4",
+  "code": 71,
   "base_code": 41,
-  "notes": "Random options on dropped gear (ATK Speed rarest, up to +25). Doomblade Soul Charge: kills and PERFECT presses store souls, the finisher releases them as explosions. Doomblade skills reworked around souls.",
+  "notes": "Souls no longer follow a new character. Combo moves jump higher and swing wider and smoother. Novice Double Strike removed (points refunded). Every combo strike splashes 25% to nearby enemies; the finisher 100%.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.3/patch_70_android.pck",
-      "sha256": "2f364329de9594191ce2356bd7e80b618522b94f0c96433b30ffee7e367ad249",
-      "size": 1029128
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.4/patch_71_android.pck",
+      "sha256": "b55da46e1b2c0d27bd7810a95a9e8a7991c92108b7b17946e6eae3afb941f698",
+      "size": 1030024
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.3/patch_70_windows.pck",
-      "sha256": "2f364329de9594191ce2356bd7e80b618522b94f0c96433b30ffee7e367ad249",
-      "size": 1029128
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.10.4/patch_71_windows.pck",
+      "sha256": "b55da46e1b2c0d27bd7810a95a9e8a7991c92108b7b17946e6eae3afb941f698",
+      "size": 1030024
     }
   }
 }
