@@ -1,8 +1,8 @@
 {
-  "version": "0.14.3",
-  "code": 79,
+  "version": "0.14.4",
+  "code": 80,
   "base_code": 41,
-  "notes": "Blade trails fade faster. Hard combo moves leave a glowing purple-to-gold trail with sparks. Maxed Perfect Rhythm: every press in the window is PERFECT, no waiting.",
+  "notes": "Much faster map changes (no more long freeze entering or leaving Boss Chapters), a loading screen, and no hitch when a boss falls.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.3/patch_79_android.pck",
-      "sha256": "22cd52fb2f61c070bcab842279dd5bc6f74989edfc6f2d57ffe2ec82dce8079c",
-      "size": 1106616
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.4/patch_80_android.pck",
+      "sha256": "c01de6b62969cbb37b9612fddb43a098608cf667cdc6e84888851729ccdadab2",
+      "size": 1115160
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.3/patch_79_windows.pck",
-      "sha256": "22cd52fb2f61c070bcab842279dd5bc6f74989edfc6f2d57ffe2ec82dce8079c",
-      "size": 1106616
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.14.4/patch_80_windows.pck",
+      "sha256": "c01de6b62969cbb37b9612fddb43a098608cf667cdc6e84888851729ccdadab2",
+      "size": 1115160
     }
   }
 }
