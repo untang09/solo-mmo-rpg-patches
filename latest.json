@@ -1,8 +1,8 @@
 {
-  "version": "0.16.0",
-  "code": 88,
+  "version": "0.17.0",
+  "code": 89,
   "base_code": 41,
-  "notes": "New map 5: Sunscar Desert (Lv 151-250). New Boots slot, ATK Speed up to +5 per slot, Boss Chapter 40 Sun Tyrant.",
+  "notes": "New class: Twin Reaver (Lv170) - a greatsword in each hand, 1+1 cuts and combined both-blade strikes, Resonance, 8 new acrobatic twin-blade moves, 9 new skills.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.16.0/patch_88_android.pck",
-      "sha256": "21aa36a8f9cb0bdd2e25a4bef6a40f9d6d6830d7d066e9c6b444ddf6f9b6e406",
-      "size": 1491416
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.17.0/patch_89_android.pck",
+      "sha256": "b336c218b5ce4fa0411865adee8fee1802dbc15e99ff3b5fc2ad2bf98f6c9660",
+      "size": 1560284
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.16.0/patch_88_windows.pck",
-      "sha256": "21aa36a8f9cb0bdd2e25a4bef6a40f9d6d6830d7d066e9c6b444ddf6f9b6e406",
-      "size": 1491416
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.17.0/patch_89_windows.pck",
+      "sha256": "b336c218b5ce4fa0411865adee8fee1802dbc15e99ff3b5fc2ad2bf98f6c9660",
+      "size": 1560284
     }
   }
 }
