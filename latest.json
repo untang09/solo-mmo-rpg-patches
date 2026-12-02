@@ -1,8 +1,8 @@
 {
-  "version": "0.17.0",
-  "code": 89,
+  "version": "0.17.1",
+  "code": 90,
   "base_code": 41,
-  "notes": "New class: Twin Reaver (Lv170) - a greatsword in each hand, 1+1 cuts and combined both-blade strikes, Resonance, 8 new acrobatic twin-blade moves, 9 new skills.",
+  "notes": "Crit over 100% now adds crit damage (+1% per 1%). Crit numbers are bigger and marked with '!' again.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.17.0/patch_89_android.pck",
-      "sha256": "b336c218b5ce4fa0411865adee8fee1802dbc15e99ff3b5fc2ad2bf98f6c9660",
-      "size": 1560284
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.17.1/patch_90_android.pck",
+      "sha256": "643ef4675d856b87458335758e73322328ac2a7e332c47340586f9517a116971",
+      "size": 1560764
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.17.0/patch_89_windows.pck",
-      "sha256": "b336c218b5ce4fa0411865adee8fee1802dbc15e99ff3b5fc2ad2bf98f6c9660",
-      "size": 1560284
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.17.1/patch_90_windows.pck",
+      "sha256": "643ef4675d856b87458335758e73322328ac2a7e332c47340586f9517a116971",
+      "size": 1560764
     }
   }
 }
