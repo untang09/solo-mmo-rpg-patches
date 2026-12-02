@@ -1,8 +1,8 @@
 {
-  "version": "0.15.1",
-  "code": 86,
+  "version": "0.15.2",
+  "code": 87,
   "base_code": 41,
-  "notes": "New combat numbers: bold, pop and arc, a style per hit type (finisher and soul blasts huge and orange), big numbers shortened (12.3K, 1.23M).",
+  "notes": "Combat numbers stack upward in order (no overlap), full numbers with commas, easier to read.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.15.1/patch_86_android.pck",
-      "sha256": "3ad5104556294ab00ad605e90959bacd58ed39ab4f824e34ed49c8bca5460811",
-      "size": 1335104
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.15.2/patch_87_android.pck",
+      "sha256": "7d8bf4a4842975fe8e92d35336544a513de0d9f6c39084d175fa47f1827a39cc",
+      "size": 1335184
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.15.1/patch_86_windows.pck",
-      "sha256": "3ad5104556294ab00ad605e90959bacd58ed39ab4f824e34ed49c8bca5460811",
-      "size": 1335104
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.15.2/patch_87_windows.pck",
+      "sha256": "7d8bf4a4842975fe8e92d35336544a513de0d9f6c39084d175fa47f1827a39cc",
+      "size": 1335184
     }
   }
 }
