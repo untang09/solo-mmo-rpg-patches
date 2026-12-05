@@ -1,8 +1,8 @@
 {
-  "version": "0.17.1",
-  "code": 90,
+  "version": "0.18.0",
+  "code": 91,
   "base_code": 41,
-  "notes": "Crit over 100% now adds crit damage (+1% per 1%). Crit numbers are bigger and marked with '!' again.",
+  "notes": "Map 6 Emberfall Caldera (Lv251-400), new class Phantom Reaver (Lv250), hit streak bonus, crossed twin-blade stance, cloaks no longer clip, smaller PERFECT text.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.17.1/patch_90_android.pck",
-      "sha256": "643ef4675d856b87458335758e73322328ac2a7e332c47340586f9517a116971",
-      "size": 1560764
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.18.0/patch_91_android.pck",
+      "sha256": "eac9770df2da89f25a80e6c21b860b92d505d74dd721e2e334a65a2ae3105a6d",
+      "size": 1787156
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.17.1/patch_90_windows.pck",
-      "sha256": "643ef4675d856b87458335758e73322328ac2a7e332c47340586f9517a116971",
-      "size": 1560764
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.18.0/patch_91_windows.pck",
+      "sha256": "eac9770df2da89f25a80e6c21b860b92d505d74dd721e2e334a65a2ae3105a6d",
+      "size": 1787156
     }
   }
 }
