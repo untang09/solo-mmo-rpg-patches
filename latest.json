@@ -1,8 +1,8 @@
 {
-  "version": "0.18.0",
-  "code": 91,
+  "version": "0.18.1",
+  "code": 92,
   "base_code": 41,
-  "notes": "Map 6 Emberfall Caldera (Lv251-400), new class Phantom Reaver (Lv250), hit streak bonus, crossed twin-blade stance, cloaks no longer clip, smaller PERFECT text.",
+  "notes": "Boss Chapter 50: the Magma Sovereign, map 6's boss, with legendary drops.",
   "app": {
     "android": {
       "code": 41,
@@ -17,14 +17,14 @@
   },
   "patches": {
     "android": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.18.0/patch_91_android.pck",
-      "sha256": "eac9770df2da89f25a80e6c21b860b92d505d74dd721e2e334a65a2ae3105a6d",
-      "size": 1787156
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.18.1/patch_92_android.pck",
+      "sha256": "c3217a48e63e9d3c8213c084dcdada8cd06fd15e1a0cf21912a159267871ef54",
+      "size": 1803848
     },
     "windows": {
-      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.18.0/patch_91_windows.pck",
-      "sha256": "eac9770df2da89f25a80e6c21b860b92d505d74dd721e2e334a65a2ae3105a6d",
-      "size": 1787156
+      "url": "https://github.com/untang09/solo-mmo-rpg-patches/releases/download/patch-v0.18.1/patch_92_windows.pck",
+      "sha256": "c3217a48e63e9d3c8213c084dcdada8cd06fd15e1a0cf21912a159267871ef54",
+      "size": 1803848
     }
   }
 }
